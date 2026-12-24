@@ -1,0 +1,14 @@
+package yyds;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public final class ᲁᲀᛱᲀ extends ᛳᛵᲁᲈ {
+    public final ᛴᛳᛲᛶ ᲈᛶᛱᛳ;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ᲁᲀᛱᲀ(ᛴᛳᛲᛶ r3) {
+        super(r3);
+        ᲁᛱᛶᛷ.ᛸᛳᛶᲁ(-951748117663744L);
+        this.ᲈᛶᛱᛳ = r3;
+    }
+}

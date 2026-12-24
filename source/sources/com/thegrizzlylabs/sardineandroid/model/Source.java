@@ -1,0 +1,21 @@
+package com.thegrizzlylabs.sardineandroid.model;
+
+import java.util.ArrayList;
+import java.util.List;
+import org.simpleframework.xml.Namespace;
+import org.simpleframework.xml.Root;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+@Namespace(prefix = "D", reference = "DAV:")
+@Root
+public class Source {
+    private List<Link> link;
+
+    public List<Link> getLink() {
+        if (this.link == null) {
+            this.link = new ArrayList();
+        }
+        return this.link;
+    }
+}

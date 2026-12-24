@@ -1,0 +1,19 @@
+package yyds;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public interface ᛷᲈᛱᛴ {
+    ᛷᲈᛱᛴ getRoot();
+
+    boolean ᛶᛴᛵᲁ();
+
+    boolean ᛸᛲᛵᲁ(ᛸᛴᲁ r1);
+
+    boolean ᛸᛳᛱᛷ(ᛸᛴᲁ r1);
+
+    boolean ᲀᛵᛵᲁ(ᛸᛴᲁ r1);
+
+    void ᲇᛸᛵᛶ(ᛸᛴᲁ r1);
+
+    void ᲈᛵᲇᛶ(ᛸᛴᲁ r1);
+}

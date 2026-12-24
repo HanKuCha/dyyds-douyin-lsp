@@ -1,0 +1,10 @@
+package com.thegrizzlylabs.sardineandroid.model;
+
+import java.util.List;
+import org.w3c.dom.Element;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public interface EntityWithAnyElement {
+    List<Element> getAny();
+}

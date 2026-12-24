@@ -1,0 +1,34 @@
+package yyds;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public final class ᛸᛸᛲᲀ {
+    public final int ᛶᛴᛵᲁ;
+    public final int ᲈᛵᲇᛶ;
+
+    public ᛸᛸᛲᲀ(int i, int i2) {
+        this.ᛶᛴᛵᲁ = i;
+        this.ᲈᛵᲇᛶ = i2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ᛸᛸᛲᲀ)) {
+            return false;
+        }
+        ᛸᛸᛲᲀ r5 = (ᛸᛸᛲᲀ) obj;
+        return this.ᛶᛴᛵᲁ == r5.ᛶᛴᛵᲁ && this.ᲈᛵᲇᛶ == r5.ᲈᛵᲇᛶ;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.ᲈᛵᲇᛶ) + (Integer.hashCode(this.ᛶᛴᛵᲁ) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder(ᲁᛱᛶᛷ.ᛸᛳᛶᲁ(-888135357042688L));
+        ᲁᛴᛸᛱ.ᛵᲇᛴᲇ(sb, this.ᛶᛴᛵᲁ, -888212666454016L);
+        return ᲁᛸᛵᛴ.ᲁᲈᲁᛶ(sb, this.ᲈᛵᲇᛶ, ')');
+    }
+}

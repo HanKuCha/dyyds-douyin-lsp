@@ -1,0 +1,39 @@
+package yyds;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public final class ᛷᲁᛵ {
+    public final int ᛶᛴᛵᲁ;
+    public final boolean ᲇᛲᛲᛳ;
+    public final int ᲈᛵᲇᛶ;
+
+    public ᛷᲁᛵ(int i, int i2, boolean z) {
+        this.ᛶᛴᛵᲁ = i;
+        this.ᲈᛵᲇᛶ = i2;
+        this.ᲇᛲᛲᛳ = z;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ᛷᲁᛵ)) {
+            return false;
+        }
+        ᛷᲁᛵ r3 = (ᛷᲁᛵ) obj;
+        return this.ᛶᛴᛵᲁ == r3.ᛶᛴᛵᲁ && this.ᲈᛵᲇᛶ == r3.ᲈᛵᲇᛶ && this.ᲇᛲᛲᛳ == r3.ᲇᛲᛲᛳ;
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.ᲇᛲᛲᛳ) + ᲁᛴᛸᛱ.ᲁᲈᲁᛶ(this.ᲈᛵᲇᛶ, Integer.hashCode(this.ᛶᛴᛵᲁ) * 31, 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("BidiRun(start=");
+        sb.append(this.ᛶᛴᛵᲁ);
+        sb.append(", end=");
+        sb.append(this.ᲈᛵᲇᛶ);
+        sb.append(", isRtl=");
+        return ᲁᛸᛵᛴ.ᛷᲈᛸᲀ(sb, this.ᲇᛲᛲᛳ, ')');
+    }
+}

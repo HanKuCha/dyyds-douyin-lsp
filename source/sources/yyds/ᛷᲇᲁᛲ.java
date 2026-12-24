@@ -1,0 +1,21 @@
+package yyds;
+
+import com.android.NativeUtil;
+
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class ᛷᲇᲁᛲ implements ᲀᛸᲁᛱ {
+    public final /* synthetic */ ᛱᛳᛳᛵ ᛲᛲᛸᲈ;
+    public final /* synthetic */ byte ᛴᛱᛲᛵ;
+
+    static {
+        NativeUtil.classesInit0(9);
+    }
+
+    public /* synthetic */ ᛷᲇᲁᛲ(ᛱᛳᛳᛵ r1, byte b) {
+        this.ᛴᛱᛲᛵ = b;
+        this.ᛲᛲᛸᲈ = r1;
+    }
+
+    @Override // yyds.ᲀᛸᲁᛱ
+    public final native Object ᲁᲈᲁᛶ(Object obj);
+}

@@ -1,0 +1,110 @@
+classes.dex bytes 6692280 sha256 56e8d50f6f181849863575dac8a94d00216731120dce07a1d7d231ed5750ee51
+classes 4775
+HIT Landroidx/appcompat/widget/SearchView; <init> (Landroid/content/Context; Landroid/util/AttributeSet; I)V 207 v2, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    205 v2, v0, Landroidx/appcompat/widget/SearchView;->ᲇᛱᲈᛵ Landroid/content/Intent;
+    206 v3, 268435456
+    207 v2, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    208 v4, "android.speech.extra.LANGUAGE_MODEL"
+HIT Landroidx/appcompat/widget/SearchView; <init> (Landroid/content/Context; Landroid/util/AttributeSet; I)V 215 v2, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    213 v2, v4, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    214 v2, v0, Landroidx/appcompat/widget/SearchView;->ᲁᛳᛵᲀ Landroid/content/Intent;
+    215 v2, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    216 v1, Landroid/widget/AutoCompleteTextView;->getDropDownAnchor()I
+HIT Landroidx/appcompat/widget/SearchView; ᛸᛳᛱᛷ (Ljava/lang/String; Landroid/net/Uri; Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent; 3 v0, v2, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    1 v0, v2, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    2 v2, 268435456
+    3 v0, v2, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    4 v3, +005h
+HIT Lcom/ss/android/ugc/awemes/MainActivity; onCreate (Landroid/os/Bundle;)V 19 v3, v4, Landroid/view/Window;->addFlags(I)V
+    17 v3
+    18 v4, 0
+    19 v3, v4, Landroid/view/Window;->addFlags(I)V
+    20 v3, Landroid/os/Build$VERSION;->SDK_INT I
+HIT Lyyds/ᛱᛴᲀᲁ; ᛵᛱᛲᛴ (Landroid/view/View;)V 96 v6, v1, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    94 v1, +007h
+    95 v1, 268435456
+    96 v6, v1, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    97 v1, "dialogXKey"
+HIT Lyyds/ᛲᛲᛸᲈ; onClick (Landroid/view/View;)V 227 v2, v10, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    225 v3
+    226 v2, v3, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    227 v2, v10, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    228 v3, Ljava/lang/ref/WeakReference;
+HIT Lyyds/ᛲᛲᛸᲈ; onClick (Landroid/view/View;)V 645 v2, v10, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    643 v3
+    644 v2, v3, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    645 v2, v10, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    646 v3, Ljava/lang/ref/WeakReference;
+HIT Lyyds/ᛲᛴᲁᛴ; ᛸᛳᛱᛷ (I I)V 95 v6, v7, Landroid/view/Window;->addFlags(I)V
+    93 v13, v13, Landroid/view/WindowManager$LayoutParams;->height I
+    94 v13, v5, +00dh
+    95 v6, v7, Landroid/view/Window;->addFlags(I)V
+    96 v12, v12, Lyyds/ᛲᛴᲁᛴ;->ᛵᛷᛶ Z
+HIT Lyyds/ᛲᲈᲈᛱ; ᛶᛴᛵᲁ ()V 22 v1, v2, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    20 v1, v2, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
+    21 v2, 1
+    22 v1, v2, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    23 v2, Lyyds/ᛲᛱᲈᲁ;->ᲈᛵᲇᛶ Ljava/lang/Object;
+HIT Lyyds/ᛳᛱᛳᛲ; onCreate (Landroid/os/Bundle;)V 14 v1, v7, Landroid/view/Window;->addFlags(I)V
+    12 v1, v3, v3, Landroid/view/Window;->setLayout(I I)V
+    13 v1, v2, Landroid/view/Window;->setGravity(I)V
+    14 v1, v7, Landroid/view/Window;->addFlags(I)V
+    15 v4, 1053609165
+HIT Lyyds/ᛳᛲᲇᲁ; onClick (Landroid/view/View;)V 44 v0, v1, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    42 v0, v1, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
+    43 v1, 1
+    44 v0, v1, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    45 v1, Lyyds/ᛷᛷᛵᛶ;->ᛶᛴᛵᲁ Lyyds/ᛷᛷᛵᛶ;
+HIT Lyyds/ᛳᛵᛶᛴ; onClick (Landroid/view/View;)V 119 v0, v1, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    117 v0, v1, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+    118 v1, 268435456
+    119 v0, v1, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    120 v1, v6, Lyyds/ᲁᛸᛲᛶ;->ᛶᛴᛵᲁ Landroid/content/Context;
+HIT Lyyds/ᛴᛳᛳᛵ; ᛲᛲᛱᲀ (Landroid/content/Context; Ljava/lang/String; Lyyds/ᛱᛴᛱᛱ; Lyyds/ᛸᲁᛷᲀ; Lyyds/ᲀᛸᲁᛱ; I)V 83 v12, v4, Landroid/view/Window;->addFlags(I)V
+    81 v12, v4, Landroid/view/Window;->setSoftInputMode(I)V
+    82 v4, 2
+    83 v12, v4, Landroid/view/Window;->addFlags(I)V
+    84 v12, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
+HIT Lyyds/ᛴᛳᛳᛵ; ᛶᛷᛷᛶ (Landroid/content/Context; Ljava/lang/String; Ljava/lang/String; Lyyds/ᛶᲀᲇᲁ; I)Lyyds/ᲁᛸᛲᛶ; 259 v3, v2, Landroid/view/Window;->addFlags(I)V
+    257 v3, v2, Landroid/view/Window;->setWindowAnimations(I)V
+    258 v2, 2
+    259 v3, v2, Landroid/view/Window;->addFlags(I)V
+    260 v3, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
+HIT Lyyds/ᛴᛸᛳᛵ; onShow (Landroid/content/DialogInterface;)V 14 v3, v0, Landroid/view/Window;->addFlags(I)V
+    12 v3, +007h
+    13 v0, 0
+    14 v3, v0, Landroid/view/Window;->addFlags(I)V
+    15 v2, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+HIT Lyyds/ᲈᛳᛷᛷ; ᛲᲀᛳᛶ (Landroid/content/Context;)V 17 v1, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    15 v3, 268435456
+    16 v2, +005h
+    17 v1, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    18 v6, v1, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+HIT Lyyds/ᲈᛳᛷᛷ; ᛲᲀᛳᛶ (Landroid/content/Context;)V 34 v1, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    32 v1, v4, v0, Landroid/content/Intent;-><init>(Ljava/lang/String; Landroid/net/Uri;)V
+    33 v2, +005h
+    34 v1, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    35 v6, v1, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+HIT Lyyds/ᛷᛳᛳᲀ; <init> (Landroid/content/Context; I Lyyds/ᲀᛶᛱᲀ;)V 146 v2, v3, Landroid/view/Window;->addFlags(I)V
+    144 v2, v3, v3, Landroid/view/Window;->setLayout(I I)V
+    145 v3, 2
+    146 v2, v3, Landroid/view/Window;->addFlags(I)V
+    147 v3, 1052938076
+HIT Lyyds/ᲀᛲᛳᲁ; run ()V 475 v0, v9, Landroid/view/Window;->addFlags(I)V
+    473 v0, v2, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    474 v9, 2
+    475 v0, v9, Landroid/view/Window;->addFlags(I)V
+    476 v2, 1056293519
+HIT Lyyds/ᲁᛸᛲᛶ; ᛶᛲᲁᲀ (Ljava/io/File; J)V 334 v2, v1, Landroid/view/Window;->addFlags(I)V
+    332 v2, v4, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
+    333 v1, 2
+    334 v2, v1, Landroid/view/Window;->addFlags(I)V
+    335 
+TOTAL addFlags 23
+TOTAL setSecure 0
+HIT Lyyds/ᛴᛴᛷᛸ; ᛵᛷᛶ (Lcom/ss/android/ugc/awemes/MainActivity;)V 1 v1, v0, Landroid/app/Activity;->setRecentsScreenshotEnabled(Z)V
+    0 v0, 1
+    1 v1, v0, Landroid/app/Activity;->setRecentsScreenshotEnabled(Z)V
+    2 
+TOTAL setRecentsScreenshotEnabled 1
+GATE (Lcom/ss/android/ugc/awemes/MainActivity; Landroid/content/SharedPreferences; Ljava/lang/Boolean;)V n= 328 first:  | v6, v17

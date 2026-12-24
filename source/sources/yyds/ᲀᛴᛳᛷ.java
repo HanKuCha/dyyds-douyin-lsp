@@ -1,0 +1,13 @@
+package yyds;
+
+import java.io.Serializable;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public final class ᲀᛴᛳᛷ implements Serializable {
+    public long ᛴᛱᛲᛵ;
+
+    public final String toString() {
+        return String.valueOf(this.ᛴᛱᛲᛵ);
+    }
+}

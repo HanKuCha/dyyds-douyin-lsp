@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-24",
+  "target_dex": {
+    "path": "D:\\Lenovo\\Documents\\deepseek\\攻击\\work\\douyin_lsp\\classes.dex",
+    "size_bytes": 6692300,
+    "sha256": "e446378b63bf4dad6f6b6f0ffa0ca0f8b94cf102445361e87453bd72feba9302",
+    "classes": 4775,
+    "methods": 24776,
+    "methods_with_code": 22405,
+    "methods_without_code": 2371,
+    "strings": 18538
+  },
+  "source_output": {
+    "path": "D:\\Lenovo\\Documents\\deepseek\\攻击\\work\\douyin_lsp\\source",
+    "sources_path": "D:\\Lenovo\\Documents\\deepseek\\攻击\\work\\douyin_lsp\\source\\sources",
+    "file_count": 4522,
+    "directory_count": 104,
+    "total_bytes": 28601807,
+    "total_chars": 24937626,
+    "line_count": 489373,
+    "top_level_packages": {
+      "yyds": 4035,
+      "org": 321,
+      "com": 108,
+      "androidx": 51,
+      "android": 4,
+      "io": 1,
+      "okhttp3": 1,
+      "readme": 1
+    },
+    "largest_file": "source\\sources\\yyds\\ᛸᛶᲈᛳ.java",
+    "largest_file_bytes": 5467692
+  },
+  "tool": {
+    "name": "JADX",
+    "version": "1.5.7",
+    "jar": "tools\\jadx-1.5.7\\lib\\jadx-1.5.7-all.jar",
+    "zip": "tools\\jadx-1.5.7.zip",
+    "zip_size_bytes": 74766896,
+    "zip_sha256": "1755e4242ade71a077438723689f404079592ec7764a3a0572f98fef94ebcbf3"
+  },
+  "command": "java -Xmx12g -Dfile.encoding=UTF-8 -cp tools\\jadx-1.5.7\\lib\\jadx-1.5.7-all.jar jadx.cli.JadxCLI -d source -r --show-bad-code --comments-level info --rename-flags none --log-level debug -j 8 classes.dex",
+  "exit_code": 3,
+  "elapsed_seconds": 20,
+  "jadx_log": {
+    "loaded_classes": 4775,
+    "loaded_methods": 24776,
+    "loaded_instructions": 1298701,
+    "finished_with_errors_count": 80,
+    "distinct_failed_methods": 43,
+    "failed_method_files": 39,
+    "warnings": 192,
+    "warning_nodes": 51,
+    "method_not_decompiled_stubs": 43
+  },
+  "coverage": {
+    "class_names_found": 4775,
+    "class_total": 4775,
+    "class_coverage_percent": 100.0,
+    "method_total": 24776,
+    "method_without_decompile_error": 24733,
+    "method_decompile_error": 43,
+    "method_decompile_success_percent": 99.83,
+    "standalone_java_files_before_supplement": 4519,
+    "standalone_java_files_after_supplement": 4522,
+    "supplement_files": [
+      "source\\sources\\yyds\\ᲇᛲᛱᛶ.java",
+      "source\\sources\\yyds\\ᲈᛸᛸᛳ.java",
+      "source\\sources\\yyds\\ᛱᛳᛳᛳ.java"
+    ]
+  },
+  "tree_manifest_sha256": "5ec25e848542c20466287f1a5decfe619e97b3b06eadda4263fe377a182437e1",
+  "logs": [
+    "subnotes\\06_jadx_run2.log",
+    "subnotes\\06_jadx_run.log"
+  ]
+}

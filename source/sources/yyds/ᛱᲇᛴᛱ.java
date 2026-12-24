@@ -1,0 +1,29 @@
+package yyds;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class ᛱᲇᛴᛱ implements ᛷᛲᲁᛶ {
+    public final /* synthetic */ ᛴᛸᛸᛱ ᛲᛲᛸᲈ;
+    public final /* synthetic */ byte ᛴᛱᛲᛵ;
+
+    public /* synthetic */ ᛱᲇᛴᛱ(ᛴᛸᛸᛱ r1, byte b) {
+        this.ᛴᛱᛲᛵ = b;
+        this.ᛲᛲᛸᲈ = r1;
+    }
+
+    @Override // yyds.ᛷᛲᲁᛶ
+    public final Object ᲈᛵᲇᛶ() {
+        byte b = this.ᛴᛱᛲᛵ;
+        ᛲᛱᛴᲀ r1 = ᛲᛱᛴᲀ.ᛶᛴᛵᲁ;
+        ᛴᛸᛸᛱ r2 = this.ᛲᛲᛸᲈ;
+        switch (b) {
+            case ᲀᛱᲇ.ᛴᛱᛲᛵ /* 0 */:
+                r2.ᲁᛵᛵᛶ();
+                break;
+            default:
+                r2.ᲁᛵᛵᛶ();
+                break;
+        }
+        return r1;
+    }
+}

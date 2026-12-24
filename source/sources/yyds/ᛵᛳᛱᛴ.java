@@ -1,0 +1,11 @@
+package yyds;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public final class ᛵᛳᛱᛴ extends ᛱᛵᲀᛸ {
+    public final ᛸᛳᛶᛶ ᲇᛸᛵᛶ = new ᛸᛳᛶᛶ();
+
+    public final void ᲁᛱᲀᲈ(ᛸᛴᛶᲀ r1, ᛱᛵᲇᛱ r2, ᲈᲁᛴᛳ r3, ᛱᛷᛵᛱ r4) {
+        this.ᲇᛸᛵᛶ.ᛷᲀᛴᛱ(r1, r2, r3, r4);
+    }
+}

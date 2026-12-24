@@ -1,0 +1,11 @@
+package yyds;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes.dex */
+public interface ᛸᲇᛲᲀ {
+    void ᛴᛱᛲᛵ(int i, ᛱ r2, int[] iArr, int[] iArr2);
+
+    default float ᛶᛴᛵᲁ() {
+        return 0.0f;
+    }
+}
