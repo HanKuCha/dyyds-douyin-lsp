@@ -1,0 +1,38 @@
+package org.simpleframework.xml.stream;
+
+import java.io.IOException;
+import java.io.Writer;
+
+/* JADX INFO: compiled from: r8-map-id-83b7ec1ecbbe1810b79a985c7d0f22d1c55c0fe7dc20c763c97fdede64ccc52c */
+/* JADX INFO: loaded from: classes_strings_decoded.dex */
+class OutputBuffer {
+    private StringBuilder text = new StringBuilder();
+
+    public void append(char[] cArr) {
+        this.text.append(cArr, 0, cArr.length);
+    }
+
+    public void clear() {
+        this.text.setLength(0);
+    }
+
+    public void write(Writer writer) throws IOException {
+        writer.append((CharSequence) this.text);
+    }
+
+    public void append(String str) {
+        this.text.append(str);
+    }
+
+    public void append(char c) {
+        this.text.append(c);
+    }
+
+    public void append(char[] cArr, int i, int i2) {
+        this.text.append(cArr, i, i2);
+    }
+
+    public void append(String str, int i, int i2) {
+        this.text.append((CharSequence) str, i, i2);
+    }
+}

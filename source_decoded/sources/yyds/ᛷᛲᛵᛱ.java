@@ -1,0 +1,23 @@
+package yyds;
+
+import android.content.ClipboardManager;
+import android.content.Context;
+import com.android.NativeUtil;
+
+/* JADX INFO: loaded from: classes_strings_decoded.dex */
+public final class ᛷᛲᛵᛱ extends ᛳᛲᛴᲀ {
+    public static final ᛷᛲᛵᛱ ᛲᛲᛸᲈ;
+    public static boolean ᲁᲈᲁᛶ;
+
+    public static native ᲇᲀᛶᛲ ᛶᲈᛸ(Context context, ClipboardManager clipboardManager);
+
+    public static native void ᲀᲈᛳᲁ(Object obj, ᛶᛴᛳᛲ r1);
+
+    @Override // yyds.ᛳᛲᛴᲀ
+    public final native void ᛴᛱᛲᛵ();
+
+    static {
+        NativeUtil.classesInit0(44);
+        ᛲᛲᛸᲈ = new ᛷᛲᛵᛱ();
+    }
+}

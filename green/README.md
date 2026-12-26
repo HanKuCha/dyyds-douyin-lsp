@@ -1,49 +1,52 @@
-# green.py — Dyyds 抖音 LSP 模块一键绿化器
+# green — Dyyds 抖音 LSP 模块绿化器
 
-对 `com.ss.android.ugc.aweme.yyds`（Dyyds）的 APK 做 5 条确定性 smali 补丁并重新签名。
+本目录提供两代构建脚本。新版本用户请直接用 **`green_v12.py`**（含抖音内免激活补丁，无需 apktool 重打包）。
 
-## 用法
+## 推荐：green_v12.py（V12 免激活二进制绿化器）
+
+对原始包 `1223130608-release.apk`（`com.ss.android.ugc.aweme.yyds`）做纯二进制等宽补丁（DEX 8 项 + `libnative.so` 免激活 3 处 + 反截屏/自检 21 处），然后 `zipalign` + `apksigner` v2/v3 签名。
+
+### 依赖
+
+- Python 3.10+
+- JDK（`java`、`keytool` 在 PATH）
+- Android SDK build-tools（含 `zipalign.exe` 与 `lib/apksigner.jar`），通过 `--bt` 指定或设置 `ANDROID_HOME` 自动探测最新版本。
+- **无需 apktool**，不经过 smali 重汇编，保持原 DEX 所有方法偏移、try/catch 与 switch 表不变。
+
+### 用法
 
 ```powershell
-python -X utf8 green.py "C:\Users\Lenovo\Downloads\AyuGram Desktop\1223130608-release.apk" `
-  -o "1223130608-release-green.apk" `
-  --apktool "tools\apktool_3.0.3.jar" `
-  --build-tools "$env:LOCALAPPDATA\Android\Sdk\build-tools\36.0.0"
+python -X utf8 green_v12.py "C:\path\to\1223130608-release.apk" `
+  -o "1223130608-release-green-v12.apk" `
+  --bt "$env:LOCALAPPDATA\Android\Sdk\build-tools\36.0.0"
 ```
 
-参数：
+### 参数
 
-- 第 1 个位置参数：原版 APK
-- `-o/--output`：输出 APK（默认 `<input>-green.apk`）
-- `--work`：解包工作目录（默认 `<output>.work`）
-- `--apktool`：apktool_3.0.3.jar 路径（默认 `green/tools/apktool_3.0.3.jar`）
-- `--build-tools`：build-tools 目录，需有 `zipalign.exe`、`apksigner.bat`（Windows；Linux 对应无后缀）
-- `--keystore`：签名 keystore（默认 `<work>/green.keystore`，不存在就 keytool 生成；口令 `douyin-green-2026`）
-- `--skip-build`：只解包 + 改 smali，不构建
+- 第 1 个位置参数：原始模块 APK 路径
+- `-o/--output`：输出 APK 路径（默认 `1223130608-release-green-v12.apk`）
+- `--keystore`：签名 keystore 路径（默认脚本同目录 `green.keystore`，不存在则用 keytool 自动生成）
+- `--ks-pass`：keystore 密码（默认 `douyin-green-2026`）
+- `--alias`：key alias（默认 `green`）
+- `--key-pass`：key 密码（默认 `douyin-green-2026`）
+- `--bt`：build-tools 目录
 
-## 规则（每版本必须命中才继续）
+### 签名一致性与覆盖安装
 
-| key | 命中数（1223130608） | 位置 |
-|---|---:|---|
-| `window_flags` | 2 | `MainActivity.onCreate` 的 `Window.addFlags(0x2000)`；`yyds.ᛴᛸᛳᛵ.onShow` 的同款 |
-| `recents` | 1 | `yyds.ᛴᛴᛷᛸ.ᛵᛷᛶ` 的 `const/4 v0, 0x0` → 0x1 |
-| `surface_secure` | 1 | `yyds.ᲀᲈᛸᛳ.<init>` 的 `SurfaceView.setSecure(Z)V` → 3×nop |
-| `gate` | 1 | `yyds.ᲈᛳᛷᛷ.ᛶᲈᛸ` 首条 `move-object/from16` → `return-void` |
+仓库 `dist/1223130608-release-green-v12.apk` 成品使用固定 keystore 签名，其证书 SHA-256 为：
+`976c728b26699f4109f01403e588707e3b1fe004862bb01ba40db3ea729a00d2`（DN `CN=green, O=lab, C=CN`）。
 
-任一规则 `counts[k] < 1` 立即 `SystemExit("补丁规则 ... 未命中")`，不会出包。目标新版本模块改了实现时，
-先按 `REPORT.md` 的定位方法重新找点，再增/改规则。
+- 本仓库默认不把私钥 `green.keystore` 提交进 git；自己本地首次运行 `green_v12.py` 会自动生成新 keystore，之后你本地重复运行产物签名保持一致。
+- 如果你要与仓库成品同证书（以便互相覆盖安装），可使用相同密码/别名自行生成同名证书导入，或直接从 Releases 下载签名好的成品 APK。
 
-## 它做了什么（实现细节）
+### 安全断言
 
-1. `java -Xmx2g -jar apktool_3.0.3.jar d -f input.apk -o decoded`。**Windows 中文路径坑**：aapt2 的 argv 在非 UTF-8 页下把中文路径读成乱码 → `failed to open directory ... (2)`。所以脚本把 `input.apk` 复制到 work、所有子进程 `cwd=work` 且参数是 ASCII 相对文件名（`decoded`、`unsigned.apk`、`aligned.apk`、`final_signed.apk`）。不要改成绝对中文路径。
-2. 对 `decoded/smali*` 下 4,775 个 smali 用 regex 逐条改，写 `PATCH_REPORT.txt`（计数）。
-3. `apktool b decoded -o unsigned.apk` → `zipalign -p -f 4 unsigned.apk aligned.apk` → `apksigner sign --v2-signing-enabled true --v3-signing-enabled true --out final_signed.apk aligned.apk` → `apksigner verify --verbose --print-certs final_signed.apk` → 拷到 `--output`。
-4. 退出码 0 = 全流程成功；打印成品的 SHA256/SIZE。
+脚本内置精确命中检查：DEX 的 8 项补丁命中数必须精确等于 `2,1,1,1,1,1,1,1`；SO 的关键位置原字节必须等于 `f803002a` 和 `e80240f9`。如果输入不是精确的原版 `1223130608` 包，脚本直接报错退出，不会产出半坏包。
 
-## 验证过的
+## 留档：green.py（早期 V1/V2 apktool 版）
 
-- 在 work 为中文路径 `...\攻击\work\douyin_lsp\green_tool\test_work` 下跑通（exit 0），
-  产出 `test_out.apk` 11,024,207 B，sha256 `0b162bd500fce22875728449f40e1d57e3def074400cdb7d4ec578a8ead8a8c5`。
-- 对其 classes.dex 跑 `verify_patched.py`：`classes.dex bytes 6692280 sha256 56e8d50f...ee51`、`classes 4775`、`TOTAL addFlags 23`、`TOTAL setSecure 0`、`TOTAL setRecentsScreenshotEnabled 1`、gate 首条 return-void。
-- 手工构建的 `dist/1223130608-release-green.apk` 是同一组补丁，SHA-256 `84F1F7...C3A5`。
-- 限制：没有 Android 设备（adb devices 空），未做真机安装实测。
+旧版仅包含 Java 弹窗/ FLAG_SECURE 层面补丁，**不能**让全新安装的修改版在抖音里生效（缺少 native 协议凭据，见 `docs/V12_NO_ACTIVATION.md`），仅留作静态分析对照。如需运行它，参考原用法：
+
+```powershell
+python -X utf8 green.py "input.apk" -o "out.apk" --apktool "tools\apktool_3.0.3.jar" --build-tools "$env:LOCALAPPDATA\Android\Sdk\build-tools\36.0.0"
+```

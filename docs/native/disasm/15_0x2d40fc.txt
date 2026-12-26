@@ -1,0 +1,566 @@
+; ᲁᲈᲁᛶ (Landroid/view/View;)Z fn_va=0x2d40fc FDE=[0x2d40fc,0x2d49d0) insns=565
+0x2d40fc: str      x29, [sp, #-0x50]!
+0x2d4100: stp      x30, x25, [sp, #0x10]
+0x2d4104: stp      x24, x23, [sp, #0x20]
+0x2d4108: stp      x22, x21, [sp, #0x30]
+0x2d410c: stp      x20, x19, [sp, #0x40]
+0x2d4110: sub      sp, sp, #0x2e0
+0x2d4114: mrs      x24, tpidr_el0
+0x2d4118: mov      x1, x2
+0x2d411c: add      x25, sp, #0x90
+0x2d4120: ldr      x8, [x24, #0x28]
+0x2d4124: adrp     x9, #0x595000
+0x2d4128: add      x9, x9, #0xa98
+0x2d412c: mov      x19, x0
+0x2d4130: str      x8, [sp, #0x2d8]
+0x2d4134: ldr      x8, [x0]
+0x2d4138: str      xzr, [x25, #0x238]
+0x2d413c: str      xzr, [x25, #0x230]
+0x2d4140: ldr      x8, [x8, #0xc8]    ; JNI? NewLocalRef (0xc8)
+0x2d4144: str      xzr, [x25, #0x228]
+0x2d4148: str      xzr, [x25, #0x220]
+0x2d414c: str      xzr, [x25, #0x218]
+0x2d4150: str      xzr, [x25, #0x210]
+0x2d4154: str      xzr, [x25, #0x208]
+0x2d4158: stp      xzr, xzr, [x25, #0x1f8]
+0x2d415c: str      x9, [x25, #0x1f0]
+0x2d4160: blr      x8
+0x2d4164: mov      x21, x0
+0x2d4168: adrp     x4, #0x5000
+0x2d416c: add      x4, x4, #0xeb2
+0x2d4170: adrp     x5, #0x6000
+0x2d4174: add      x5, x5, #0x26a
+0x2d4178: adrp     x6, #0xd000
+0x2d417c: add      x6, x6, #0x64f
+0x2d4180: add      x1, sp, #0x2c8
+0x2d4184: add      x2, sp, #0x2a8
+0x2d4188: mov      x0, x19
+0x2d418c: mov      w3, #1
+0x2d4190: bl       #0x23536c    ; CALL RESOLVE_FIELD(env, &cls_global, &fid_global, isStatic, cls_cstr, field_cstr, sig_cstr)
+0x2d4194: adrp     x10, #0x595000
+0x2d4198: add      x10, x10, #0xac8
+0x2d419c: adrp     x8, #0x595000
+0x2d41a0: add      x8, x8, #0xaa8
+0x2d41a4: str      x10, [x25, #0x1b0]
+0x2d41a8: adrp     x10, #0x595000
+0x2d41ac: add      x10, x10, #0xad8
+0x2d41b0: str      x8, [x25, #0x1e0]
+0x2d41b4: and      w8, w0, #1
+0x2d41b8: str      x10, [x25, #0x1a0]
+0x2d41bc: adrp     x10, #0x595000
+0x2d41c0: add      x10, x10, #0xae8
+0x2d41c4: str      x10, [x25, #0x190]
+0x2d41c8: mov      w10, #0x2c4a
+0x2d41cc: and      x11, x0, #1
+0x2d41d0: str      w10, [sp, #0x20c]
+0x2d41d4: adrp     x10, #0x595000
+0x2d41d8: add      x10, x10, #0xaf8
+0x2d41dc: str      x10, [x25, #0x170]
+0x2d41e0: mov      w10, #0x2c66
+0x2d41e4: adrp     x9, #0x595000
+0x2d41e8: add      x9, x9, #0xab8
+0x2d41ec: str      w10, [sp, #0x1ec]
+0x2d41f0: adrp     x10, #0x595000
+0x2d41f4: add      x10, x10, #0xb08
+0x2d41f8: str      w8, [sp, #0x27c]
+0x2d41fc: adrp     x8, #0x555000
+0x2d4200: add      x8, x8, #0x4e0
+0x2d4204: str      x10, [x25, #0x150]
+0x2d4208: adrp     x10, #0x595000
+0x2d420c: add      x10, x10, #0xb18
+0x2d4210: str      x9, [x25, #0x1d0]
+0x2d4214: mov      w9, #0x2c69
+0x2d4218: str      x10, [x25, #0x140]
+0x2d421c: adrp     x10, #0x595000
+0x2d4220: add      x10, x10, #0xb28
+0x2d4224: str      x10, [x25, #0x130]
+0x2d4228: mov      w10, #0x2c50
+0x2d422c: str      w10, [sp, #0x1ac]
+0x2d4230: adrp     x10, #0x595000
+0x2d4234: add      x10, x10, #0xb38
+0x2d4238: str      x10, [x25, #0x110]
+0x2d423c: adrp     x10, #0x595000
+0x2d4240: add      x10, x10, #0xb48
+0x2d4244: str      x10, [x25, #0x100]
+0x2d4248: mov      w10, #0x2c53
+0x2d424c: str      w10, [sp, #0x17c]
+0x2d4250: adrp     x10, #0x595000
+0x2d4254: add      x10, x10, #0xb58
+0x2d4258: str      x10, [x25, #0xe0]
+0x2d425c: adrp     x10, #0x595000
+0x2d4260: add      x10, x10, #0xb68
+0x2d4264: str      x10, [x25, #0xd0]
+0x2d4268: adrp     x10, #0x595000
+0x2d426c: add      x10, x10, #0xb78
+0x2d4270: str      x10, [x25, #0xc0]
+0x2d4274: adrp     x10, #0x595000
+0x2d4278: add      x10, x10, #0xb88
+0x2d427c: str      x10, [x25, #0xb0]
+0x2d4280: adrp     x10, #0x595000
+0x2d4284: add      x10, x10, #0xb98
+0x2d4288: str      x10, [x25, #0xa0]
+0x2d428c: adrp     x10, #0x595000
+0x2d4290: add      x10, x10, #0xba8
+0x2d4294: str      x10, [x25, #0x90]
+0x2d4298: adrp     x10, #0x595000
+0x2d429c: add      x10, x10, #0xbb8
+0x2d42a0: str      x10, [x25, #0x80]
+0x2d42a4: adrp     x10, #0x595000
+0x2d42a8: add      x10, x10, #0xbc8
+0x2d42ac: str      x10, [x25, #0x70]
+0x2d42b0: adrp     x10, #0x595000
+0x2d42b4: add      x10, x10, #0xbd8
+0x2d42b8: str      x10, [x25, #0x60]
+0x2d42bc: mov      w10, #0x2c4b
+0x2d42c0: str      w10, [sp, #0xdc]
+0x2d42c4: mov      w10, #0x2c5e
+0x2d42c8: str      w10, [sp, #0xcc]
+0x2d42cc: adrp     x10, #0x595000
+0x2d42d0: add      x10, x10, #0xbe8
+0x2d42d4: str      x10, [x25, #0x30]
+0x2d42d8: adrp     x10, #0x595000
+0x2d42dc: add      x10, x10, #0xbf8
+0x2d42e0: str      x10, [x25, #0x20]
+0x2d42e4: mov      w10, #0x2c61
+0x2d42e8: str      w10, [sp, #0x9c]
+0x2d42ec: adrp     x10, #0x595000
+0x2d42f0: add      x10, x10, #0xc08
+0x2d42f4: str      x10, [x25]
+0x2d42f8: adrp     x10, #0x595000
+0x2d42fc: add      x10, x10, #0xc18
+0x2d4300: str      x10, [sp, #0x80]
+0x2d4304: adrp     x10, #0x595000
+0x2d4308: add      x10, x10, #0xc28
+0x2d430c: str      x10, [sp, #0x70]
+0x2d4310: adrp     x10, #0x595000
+0x2d4314: add      x10, x10, #0xc38
+0x2d4318: str      x10, [sp, #0x50]
+0x2d431c: adrp     x10, #0x595000
+0x2d4320: add      x10, x10, #0xc48
+0x2d4324: str      x10, [sp, #0x40]
+0x2d4328: adrp     x10, #0x595000
+0x2d432c: add      x10, x10, #0xc58
+0x2d4330: str      x10, [sp, #0x30]
+0x2d4334: ldr      x10, [x25, #0x1f0]
+0x2d4338: str      x8, [x25, #0x1c0]
+0x2d433c: ldr      x10, [x10, x11, lsl #3]
+0x2d4340: str      x8, [x25, #0x180]
+0x2d4344: str      x8, [x25, #0x160]
+0x2d4348: str      x8, [x25, #0x120]
+0x2d434c: str      x8, [x25, #0xf0]
+0x2d4350: str      x8, [x25, #0x50]
+0x2d4354: str      x8, [x25, #0x40]
+0x2d4358: str      x8, [x25, #0x10]
+0x2d435c: str      x8, [sp, #0x60]
+0x2d4360: str      x8, [sp, #0x20]
+0x2d4364: str      x8, [sp, #0x10]
+0x2d4368: mov      w8, #0x2c6a
+0x2d436c: str      w9, [sp, #0x24c]
+0x2d4370: str      w9, [sp, #0x5c]
+0x2d4374: str      w9, [sp, #0x1c]
+0x2d4378: str      w8, [sp, #0xc]
+0x2d437c: br       x10
+0x2d4380: ldr      x8, [x19]
+0x2d4384: ldr      x2, [x25, #0x218]
+0x2d4388: mov      x0, x19
+0x2d438c: ldr      x1, [x25, #0x238]
+0x2d4390: ldr      x8, [x8, #0x488]    ; JNI? GetStaticObjectField (0x488)
+0x2d4394: blr      x8
+0x2d4398: ldr      x8, [x19]
+0x2d439c: mov      x20, x0
+0x2d43a0: mov      x0, x19
+0x2d43a4: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d43a8: blr      x8
+0x2d43ac: ldr      x8, [x25, #0x1e0]
+0x2d43b0: tst      w0, #0xff
+0x2d43b4: cset     w9, eq
+0x2d43b8: ldr      x8, [x8, w9, uxtw #3]
+0x2d43bc: str      w9, [sp, #0x26c]
+0x2d43c0: br       x8
+0x2d43c4: cmp      x20, #0
+0x2d43c8: ldr      x8, [x25, #0x1d0]
+0x2d43cc: cset     w9, eq
+0x2d43d0: ldr      x8, [x8, w9, uxtw #3]
+0x2d43d4: str      w9, [sp, #0x25c]
+0x2d43d8: br       x8
+0x2d43dc: ldr      x8, [x19]
+0x2d43e0: mov      x0, x19
+0x2d43e4: mov      x1, x20
+0x2d43e8: ldr      x8, [x8, #0x6c8]    ; JNI? MonitorEnter (0x6c8)
+0x2d43ec: blr      x8
+0x2d43f0: ldr      x8, [x19]
+0x2d43f4: mov      x0, x19
+0x2d43f8: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d43fc: blr      x8
+0x2d4400: ldr      x8, [x25, #0x1b0]
+0x2d4404: tst      w0, #0xff
+0x2d4408: cset     w9, eq
+0x2d440c: ldr      x8, [x8, w9, uxtw #3]
+0x2d4410: str      w9, [sp, #0x23c]
+0x2d4414: br       x8
+0x2d4418: ldr      x2, [x25, #0x210]
+0x2d441c: ldr      x8, [x25, #0x1a0]
+0x2d4420: cmp      x2, #0
+0x2d4424: cset     w9, eq
+0x2d4428: ldr      x8, [x8, w9, uxtw #3]
+0x2d442c: str      w9, [sp, #0x22c]
+0x2d4430: br       x8
+0x2d4434: b        #0x2d4480
+0x2d4438: adrp     x4, #0x5000
+0x2d443c: add      x4, x4, #0xeb2
+0x2d4440: adrp     x5, #0x5000
+0x2d4444: add      x5, x5, #0xcf4
+0x2d4448: adrp     x6, #0xd000
+0x2d444c: add      x6, x6, #0xd3b
+0x2d4450: add      x1, sp, #0x2c8
+0x2d4454: add      x2, sp, #0x2a0
+0x2d4458: mov      x0, x19
+0x2d445c: mov      w3, #1
+0x2d4460: bl       #0x23536c    ; CALL RESOLVE_FIELD(env, &cls_global, &fid_global, isStatic, cls_cstr, field_cstr, sig_cstr)
+0x2d4464: ldr      x8, [x25, #0x190]
+0x2d4468: and      x9, x0, #1
+0x2d446c: ldr      x8, [x8, x9, lsl #3]
+0x2d4470: and      w9, w0, #1
+0x2d4474: str      w9, [sp, #0x21c]
+0x2d4478: br       x8
+0x2d447c: ldr      x2, [x25, #0x210]
+0x2d4480: ldr      x8, [x19]
+0x2d4484: ldr      x1, [x25, #0x238]
+0x2d4488: mov      x0, x19
+0x2d448c: ldr      x8, [x8, #0x488]    ; JNI? GetStaticObjectField (0x488)
+0x2d4490: blr      x8
+0x2d4494: ldr      x8, [x19]
+0x2d4498: mov      x22, x0
+0x2d449c: mov      x0, x19
+0x2d44a0: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d44a4: blr      x8
+0x2d44a8: ldr      x8, [x25, #0x170]
+0x2d44ac: tst      w0, #0xff
+0x2d44b0: cset     w9, eq
+0x2d44b4: ldr      x8, [x8, w9, uxtw #3]
+0x2d44b8: str      w9, [sp, #0x1fc]
+0x2d44bc: br       x8
+0x2d44c0: cmp      x22, #0
+0x2d44c4: ldr      x8, [x25, #0x150]
+0x2d44c8: cset     w9, eq
+0x2d44cc: ldr      x8, [x8, w9, uxtw #3]
+0x2d44d0: str      w9, [sp, #0x1dc]
+0x2d44d4: br       x8
+0x2d44d8: ldr      x2, [x25, #0x200]
+0x2d44dc: ldr      x8, [x25, #0x140]
+0x2d44e0: cmp      x2, #0
+0x2d44e4: cset     w9, eq
+0x2d44e8: ldr      x8, [x8, w9, uxtw #3]
+0x2d44ec: str      w9, [sp, #0x1cc]
+0x2d44f0: br       x8
+0x2d44f4: b        #0x2d4540
+0x2d44f8: adrp     x4, #0x9000
+0x2d44fc: add      x4, x4, #0x2ce
+0x2d4500: adrp     x5, #0x7000
+0x2d4504: add      x5, x5, #0x706
+0x2d4508: adrp     x6, #0xd000
+0x2d450c: add      x6, x6, #0x524
+0x2d4510: add      x1, sp, #0x2c0
+0x2d4514: add      x2, sp, #0x290
+0x2d4518: mov      x0, x19
+0x2d451c: mov      w3, wzr
+0x2d4520: bl       #0x2351f8    ; CALL RESOLVE_METHOD(env, &cls_global, &mid_global, isStatic, cls_cstr, name_cstr, sig_cstr)
+0x2d4524: ldr      x8, [x25, #0x130]
+0x2d4528: and      x9, x0, #1
+0x2d452c: ldr      x8, [x8, x9, lsl #3]
+0x2d4530: and      w9, w0, #1
+0x2d4534: str      w9, [sp, #0x1bc]
+0x2d4538: br       x8
+0x2d453c: ldr      x2, [x25, #0x200]
+0x2d4540: ldr      x8, [x19]
+0x2d4544: add      x3, sp, #0x2d0
+0x2d4548: mov      x0, x19
+0x2d454c: mov      x1, x22
+0x2d4550: str      x21, [x25, #0x240]
+0x2d4554: ldr      x8, [x8, #0x120]    ; JNI? CallObjectMethodA (0x120)
+0x2d4558: blr      x8
+0x2d455c: ldr      x8, [x19]
+0x2d4560: mov      x22, x0
+0x2d4564: mov      x0, x19
+0x2d4568: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d456c: blr      x8
+0x2d4570: ldr      x8, [x25, #0x110]
+0x2d4574: tst      w0, #0xff
+0x2d4578: cset     w9, eq
+0x2d457c: ldr      x8, [x8, w9, uxtw #3]
+0x2d4580: str      w9, [sp, #0x19c]
+0x2d4584: br       x8
+0x2d4588: cmp      x21, #0
+0x2d458c: ldr      x8, [x25, #0x100]
+0x2d4590: cset     w9, eq
+0x2d4594: ldr      x8, [x8, w9, uxtw #3]
+0x2d4598: str      w9, [sp, #0x18c]
+0x2d459c: br       x8
+0x2d45a0: ldr      x8, [x19]
+0x2d45a4: mov      x0, x19
+0x2d45a8: mov      x1, x21
+0x2d45ac: ldr      x8, [x8, #0xb8]    ; JNI? DeleteLocalRef (0xb8)
+0x2d45b0: blr      x8
+0x2d45b4: adrp     x2, #0x5000
+0x2d45b8: add      x2, x2, #0xabb
+0x2d45bc: add      x1, sp, #0x2b8
+0x2d45c0: mov      x0, x19
+0x2d45c4: bl       #0x23508c    ; CALL RESOLVE_CLASS(env, &cls_global, cls_cstr)
+0x2d45c8: ldr      x8, [x25, #0xe0]
+0x2d45cc: and      x9, x0, #1
+0x2d45d0: mov      x21, x22
+0x2d45d4: ldr      x8, [x8, x9, lsl #3]
+0x2d45d8: and      w9, w0, #1
+0x2d45dc: str      w9, [sp, #0x16c]
+0x2d45e0: br       x8
+0x2d45e4: ldr      x2, [x25, #0x228]
+0x2d45e8: adrp     x3, #0x5000
+0x2d45ec: add      x3, x3, #0xabb
+0x2d45f0: mov      x0, x19
+0x2d45f4: mov      x1, x22
+0x2d45f8: bl       #0x234ffc    ; CALL CHECK_IS_INSTANCE(env, obj, cls, msg) [throws ClassCastException on mismatch]
+0x2d45fc: ldr      x8, [x25, #0xd0]
+0x2d4600: and      x9, x0, #1
+0x2d4604: mov      x21, x22
+0x2d4608: ldr      x8, [x8, x9, lsl #3]
+0x2d460c: and      w9, w0, #1
+0x2d4610: str      w9, [sp, #0x15c]
+0x2d4614: br       x8
+0x2d4618: ldr      x8, [x19]
+0x2d461c: mov      x0, x19
+0x2d4620: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d4624: blr      x8
+0x2d4628: ldr      x8, [x25, #0xc0]
+0x2d462c: tst      w0, #0xff
+0x2d4630: mov      x21, x22
+0x2d4634: cset     w9, eq
+0x2d4638: ldr      x8, [x8, w9, uxtw #3]
+0x2d463c: str      w9, [sp, #0x14c]
+0x2d4640: br       x8
+0x2d4644: cmp      x22, #0
+0x2d4648: ldr      x8, [x25, #0xb0]
+0x2d464c: cset     w9, eq
+0x2d4650: ldr      x8, [x8, w9, uxtw #3]
+0x2d4654: str      w9, [sp, #0x13c]
+0x2d4658: br       x8
+0x2d465c: adrp     x4, #0x5000
+0x2d4660: add      x4, x4, #0xabb
+0x2d4664: adrp     x5, #0x5000
+0x2d4668: add      x5, x5, #0xa9d
+0x2d466c: adrp     x6, #0xc000
+0x2d4670: add      x6, x6, #0xc1
+0x2d4674: add      x1, sp, #0x2b8
+0x2d4678: add      x2, sp, #0x298
+0x2d467c: mov      x0, x19
+0x2d4680: mov      w3, wzr
+0x2d4684: bl       #0x23536c    ; CALL RESOLVE_FIELD(env, &cls_global, &fid_global, isStatic, cls_cstr, field_cstr, sig_cstr)
+0x2d4688: ldr      x8, [x25, #0xa0]
+0x2d468c: and      x9, x0, #1
+0x2d4690: mov      x21, x22
+0x2d4694: ldr      x8, [x8, x9, lsl #3]
+0x2d4698: and      w9, w0, #1
+0x2d469c: str      w9, [sp, #0x12c]
+0x2d46a0: br       x8
+0x2d46a4: ldr      x8, [x19]
+0x2d46a8: ldr      x2, [x25, #0x208]
+0x2d46ac: mov      x0, x19
+0x2d46b0: mov      x1, x22
+0x2d46b4: ldr      x8, [x8, #0x2f8]    ; JNI? GetObjectField (0x2f8)
+0x2d46b8: blr      x8
+0x2d46bc: ldr      x8, [x19]
+0x2d46c0: mov      x23, x0
+0x2d46c4: mov      x0, x19
+0x2d46c8: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d46cc: blr      x8
+0x2d46d0: ldr      x8, [x25, #0x90]
+0x2d46d4: tst      w0, #0xff
+0x2d46d8: mov      x21, x22
+0x2d46dc: cset     w9, eq
+0x2d46e0: ldr      x8, [x8, w9, uxtw #3]
+0x2d46e4: str      w9, [sp, #0x11c]
+0x2d46e8: br       x8
+0x2d46ec: ldr      x8, [x19]
+0x2d46f0: mov      x0, x19
+0x2d46f4: mov      x1, x22
+0x2d46f8: ldr      x8, [x8, #0xb8]    ; JNI? DeleteLocalRef (0xb8)
+0x2d46fc: blr      x8
+0x2d4700: cmp      x23, #0
+0x2d4704: ldr      x8, [x25, #0x80]
+0x2d4708: mov      x21, xzr
+0x2d470c: cset     w9, eq
+0x2d4710: ldr      x8, [x8, w9, uxtw #3]
+0x2d4714: str      w9, [sp, #0x10c]
+0x2d4718: br       x8
+0x2d471c: adrp     x4, #0x5000
+0x2d4720: add      x4, x4, #0x988
+0x2d4724: adrp     x5, #0x6000
+0x2d4728: add      x5, x5, #0xdb4
+0x2d472c: adrp     x6, #0xa000
+0x2d4730: add      x6, x6, #0x42e
+0x2d4734: add      x1, sp, #0x2b0
+0x2d4738: add      x2, sp, #0x288
+0x2d473c: mov      x0, x19
+0x2d4740: mov      w3, wzr
+0x2d4744: mov      x21, x23
+0x2d4748: bl       #0x2351f8    ; CALL RESOLVE_METHOD(env, &cls_global, &mid_global, isStatic, cls_cstr, name_cstr, sig_cstr)
+0x2d474c: ldr      x8, [x25, #0x70]
+0x2d4750: and      x9, x0, #1
+0x2d4754: ldr      x8, [x8, x9, lsl #3]
+0x2d4758: and      w9, w0, #1
+0x2d475c: str      w9, [sp, #0xfc]
+0x2d4760: br       x8
+0x2d4764: ldr      x8, [x19]
+0x2d4768: ldr      x2, [x25, #0x1f8]
+0x2d476c: add      x3, sp, #0x2d0
+0x2d4770: mov      x0, x19
+0x2d4774: mov      x1, x21
+0x2d4778: ldr      x8, [x8, #0x138]    ; JNI? CallBooleanMethodA (0x138)
+0x2d477c: blr      x8
+0x2d4780: ldr      x8, [x19]
+0x2d4784: mov      w22, w0
+0x2d4788: mov      x0, x19
+0x2d478c: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d4790: blr      x8
+0x2d4794: ldr      x8, [x25, #0x60]
+0x2d4798: tst      w0, #0xff
+0x2d479c: cset     w9, eq
+0x2d47a0: ldr      x8, [x8, w9, uxtw #3]
+0x2d47a4: str      w9, [sp, #0xec]
+0x2d47a8: br       x8
+0x2d47ac: and      w8, w22, #0xff
+0x2d47b0: cmp      w8, #1
+0x2d47b4: cset     w21, eq
+0x2d47b8: b        #0x2d4978
+0x2d47bc: adrp     x1, #0x9000
+0x2d47c0: add      x1, x1, #0x43a
+0x2d47c4: adrp     x2, #0x9000
+0x2d47c8: add      x2, x2, #0x444
+0x2d47cc: mov      x0, x19
+0x2d47d0: bl       #0x234db8    ; CALL THROW_NEW(env, cls_cstr, msg_cstr) [FindClass+ThrowNew+DeleteLocalRef]
+0x2d47d4: ldr      x8, [x19]
+0x2d47d8: mov      x0, x19
+0x2d47dc: ldr      x8, [x8, #0x78]    ; JNI? ExceptionOccurred (0x78)
+0x2d47e0: blr      x8
+0x2d47e4: ldr      x8, [x19]
+0x2d47e8: mov      x22, x0
+0x2d47ec: mov      x0, x19
+0x2d47f0: ldr      x8, [x8, #0x88]    ; JNI? ExceptionClear (0x88)
+0x2d47f4: blr      x8
+0x2d47f8: adrp     x2, #0x9000
+0x2d47fc: add      x2, x2, #0xba8
+0x2d4800: mov      x0, x19
+0x2d4804: mov      x1, x22
+0x2d4808: bl       #0x234f84    ; CALL IS_INSTANCE_OF(env, obj, cls_cstr)
+0x2d480c: ldr      x8, [sp, #0x40]
+0x2d4810: and      x9, x0, #1
+0x2d4814: ldr      x8, [x8, x9, lsl #3]
+0x2d4818: and      w9, w0, #1
+0x2d481c: str      w9, [sp, #0x3c]
+0x2d4820: br       x8
+0x2d4824: cmp      x21, #0
+0x2d4828: ldr      x8, [sp, #0x30]
+0x2d482c: cset     w9, eq
+0x2d4830: ldr      x8, [x8, w9, uxtw #3]
+0x2d4834: str      w9, [sp, #0x2c]
+0x2d4838: br       x8
+0x2d483c: ldr      x8, [x19]
+0x2d4840: mov      x0, x19
+0x2d4844: mov      x1, x21
+0x2d4848: ldr      x8, [x8, #0xb8]    ; JNI? DeleteLocalRef (0xb8)
+0x2d484c: blr      x8
+0x2d4850: ldr      x8, [x19]
+0x2d4854: mov      x0, x19
+0x2d4858: mov      x1, x20
+0x2d485c: ldr      x8, [x8, #0x6d0]    ; JNI? MonitorExit (0x6d0)
+0x2d4860: blr      x8
+0x2d4864: ldr      x8, [x25]
+0x2d4868: cmp      w0, #0
+0x2d486c: cset     w9, eq
+0x2d4870: ldr      x8, [x8, w9, uxtw #3]
+0x2d4874: str      w9, [sp, #0x8c]
+0x2d4878: br       x8
+0x2d487c: ldr      x8, [x19]
+0x2d4880: mov      x0, x19
+0x2d4884: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d4888: blr      x8
+0x2d488c: ldr      x8, [sp, #0x80]
+0x2d4890: tst      w0, #0xff
+0x2d4894: cset     w9, eq
+0x2d4898: ldr      x8, [x8, w9, uxtw #3]
+0x2d489c: str      w9, [sp, #0x7c]
+0x2d48a0: br       x8
+0x2d48a4: cmp      x22, #0
+0x2d48a8: ldr      x8, [sp, #0x70]
+0x2d48ac: cset     w9, eq
+0x2d48b0: ldr      x8, [x8, w9, uxtw #3]
+0x2d48b4: str      w9, [sp, #0x6c]
+0x2d48b8: br       x8
+0x2d48bc: ldr      x8, [x19]
+0x2d48c0: mov      x0, x19
+0x2d48c4: mov      x1, x22
+0x2d48c8: ldr      x8, [x8, #0x68]    ; JNI? Throw (0x68)
+0x2d48cc: blr      x8
+0x2d48d0: ldr      x8, [x19]
+0x2d48d4: mov      x0, x19
+0x2d48d8: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d48dc: blr      x8
+0x2d48e0: ldr      x8, [sp, #0x50]
+0x2d48e4: tst      w0, #0xff
+0x2d48e8: mov      x21, x22
+0x2d48ec: cset     w9, eq
+0x2d48f0: ldr      x8, [x8, w9, uxtw #3]
+0x2d48f4: str      w9, [sp, #0x4c]
+0x2d48f8: br       x8
+0x2d48fc: ldr      x8, [x19]
+0x2d4900: mov      x0, x19
+0x2d4904: mov      x1, x22
+0x2d4908: ldr      x8, [x8, #0x68]    ; JNI? Throw (0x68)
+0x2d490c: blr      x8
+0x2d4910: ldr      x8, [x19]
+0x2d4914: mov      x0, x19
+0x2d4918: mov      x1, x22
+0x2d491c: ldr      x8, [x8, #0xb8]    ; JNI? DeleteLocalRef (0xb8)
+0x2d4920: blr      x8
+0x2d4924: b        #0x2d4940
+0x2d4928: adrp     x1, #0x9000
+0x2d492c: add      x1, x1, #0x43a
+0x2d4930: adrp     x2, #0x9000
+0x2d4934: add      x2, x2, #0x444
+0x2d4938: mov      x0, x19
+0x2d493c: bl       #0x234db8    ; CALL THROW_NEW(env, cls_cstr, msg_cstr) [FindClass+ThrowNew+DeleteLocalRef]
+0x2d4940: mov      w21, wzr
+0x2d4944: ldr      x8, [x24, #0x28]
+0x2d4948: ldr      x9, [sp, #0x2d8]
+0x2d494c: cmp      x8, x9
+0x2d4950: b.ne     #0x2d49cc
+0x2d4954: mov      w0, w21
+0x2d4958: add      sp, sp, #0x2e0
+0x2d495c: ldp      x20, x19, [sp, #0x40]
+0x2d4960: ldp      x22, x21, [sp, #0x30]
+0x2d4964: ldp      x24, x23, [sp, #0x20]
+0x2d4968: ldp      x30, x25, [sp, #0x10]
+0x2d496c: ldr      x29, [sp], #0x50
+0x2d4970: ret
+0x2d4974: mov      w21, wzr
+0x2d4978: ldr      x8, [x19]
+0x2d497c: mov      x0, x19
+0x2d4980: mov      x1, x20
+0x2d4984: ldr      x8, [x8, #0x6d0]    ; JNI? MonitorExit (0x6d0)
+0x2d4988: blr      x8
+0x2d498c: ldr      x8, [x25, #0x30]
+0x2d4990: cmp      w0, #0
+0x2d4994: cset     w9, eq
+0x2d4998: ldr      x8, [x8, w9, uxtw #3]
+0x2d499c: str      w9, [sp, #0xbc]
+0x2d49a0: br       x8
+0x2d49a4: ldr      x8, [x19]
+0x2d49a8: mov      x0, x19
+0x2d49ac: ldr      x8, [x8, #0x720]    ; JNI? ExceptionCheck (0x720)
+0x2d49b0: blr      x8
+0x2d49b4: ldr      x8, [x25, #0x20]
+0x2d49b8: tst      w0, #0xff
+0x2d49bc: cset     w9, eq
+0x2d49c0: ldr      x8, [x8, w9, uxtw #3]
+0x2d49c4: str      w9, [sp, #0xac]
+0x2d49c8: br       x8
+0x2d49cc: bl       #0x540c50    ; CALL strlen
