@@ -92,7 +92,7 @@ python -X utf8 green\green_v12.py "C:\path\to\1223130608-release.apk" `
 | `docs/DEOBF_MAPPING.md` / `docs/deobf_mapping.json` | 混淆类/成员语义映射表与机器可读映射 JSON |
 | `docs/native/JNI_ANTI_SCREENSHOT.md` / `docs/native/NATIVE_AND_DEX2C.md` | `libnative.so` 反截屏 JNI 桥逐一反汇编解析、1,255 个 Dex2C/native 方法映射与说明 |
 | `docs/native/NATIVE_METHODS_MAP.json` / `docs/native/disasm/` | native 方法地址映射 JSON 与 20 个核心 JNI 桥完整反汇编 |
-| `source_decoded/sources/` | **字符串全解密后的 JADX 源码**（4,522 个 `.java`，约 26.5 MiB，`ᲁᛱᛶᛷ.ᛸᛳᛶᲁ` 加密字符串已替换为明文，阅读体验远好于原始混淆字符串版） |
+| `source_decoded/sources/` | **字符串全解密后的 JADX 反编译源码（仅供逆向阅读与补丁定位，不是可直接 Gradle 编译的工程）**（4,522 个 `.java`，约 26.5 MiB；无 `build.gradle` / `AndroidManifest.xml` / `res`，含约 43 处 `Method not decompiled` 及 1,205 个仅有声明的 `native` 方法，真正实现位于未开源的 `libnative.so` 机器码中。要在其基础上改功能请走 `green/green_v12.py` 二进制/smali 补丁路线，或参考 `docs/FEATURE_CATALOG.md` 的 571 个宿主定位键用 libxposed API 自行重写） |
 | `source/sources/` | 早期未解字符串版 JADX 源码（4,522 个 `.java`，留档对照） |
 | `REPORT.md` / `docs/subnotes/` | 早期静态逆向报告与 8 篇专项笔记（历史文档，部分结论已被真机实测与新报告更新） |
 | `SHA256SUMS.txt` | 关键交付物 SHA-256 清单 |
